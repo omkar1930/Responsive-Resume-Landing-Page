@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive-Resume-Landing-Page</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="main-container">
+    <nav class="navbar">
+      <div class="logo">
+        <img src="./Assets/CompanyLogo.png" alt="Logo" />
+      </div>
+
+      
+      
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Services</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+
+      <div class="nav-button">
+        <button class="btn-button">Get A Quote</button>
+      </div>
+
+       <button class="hamburger">
+    <img src="./Assets/option-icon.png" alt="Menu">
+  </button>
+
+    </nav>
+
+    
+ 
+    <!-- Overlay -->
+<div class="overlay">
+
+<!-- Side Panel -->
+<div class="side-panel">
+
+   <div class="panel_head_section">
+     <div class="side_panel_logo">
+        <img class="side_panel_logo_img" src="./Assets/CompanyLogo.png" alt="Logo" />
+      </div>
+
+  <button class="close-btn">
+    <img src="./Assets/close-rounded.png" alt="Close">
+  </button>
+
+   </div>
+  <ul>
+    <li class="active"><img src="./Assets/Home.png"><a href="./index.html">Home</a></li>
+    <li><img src="./Assets/AboutUs.png"><a href="#">About Us</a></li>
+    <li><img src="./Assets/OurServices.png"><a href="#">Our Services</a></li>
+    <li><img src="./Assets/Pricing.png"><a href="#">Pricing</a></li>
+    <li><img src="./Assets/FAQ.png"><a href="#">FAQ</a></li>
+  </ul>
+
+  <button class="btn-button">CONTACT US</button>
+</div>
+
+</div>
+
+    <div class="main-content">
+      <div class="hero-section">
+        <div class="hero-heading">
+          <h1>
+            Your Resume <br /><span class="highlight">Deserves A Yes</span> Let’s
+            <br />Make It Happen
+          </h1>
+        </div>
+        <img class="underline" src="./Assets/Underline.png" alt="underline" />
+        <div class="hero-text">
+          <p>
+            If your resume isn’t getting responses, it’s time for an upgrade.
+            Get an ATS-optimized resume crafted by HR experts to help you land
+            more interviews. Our resumes are designed to get your foot in the
+            door and place your name at the top of the shortlist.
+          </p>
+        </div>
+
+        <div class="hero-btns">
+          <div class="hero-btn1">
+            <button class="btn-button">RESUME PACKAGES</button>
+          </div>
+          <div class="hero-btn2">
+            <button class="btn-button">CONTACT US</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="./Assets/HeroImage.png" alt="Hero Image" />
+      </div>
+    </div>
+  </div>
+
+  
+    <div class="main-section2">
+      <div class="head-section">
+        <div class="btn">
+          <div class="what-btn">What You Get</div>
+        </div>
+
+        <div class="head-text">
+          <h1>
+            You’re Not Just <span class="highlight">Another Applicant</span> And
+            Your <br />Resume Shouldn’t Look Like One
+          </h1>
+        </div>
+      </div>
+
+      <div class="card-section">
+        <div class="card">
+          <div class="card-img-section">
+            <div class="img1">
+              <img src="./Assets/WhatYouGet-1.png" alt="resume images" />
+            </div>
+            <div class="card-heading">
+              <h6>A Resume Format That<br />Gets You Interviews</h6>
+            </div>
+          </div>
+          <div class="card-para">
+            <p>
+              Get a professionally written, keyword-optimized resume that lands
+              in recruiter inboxes.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-section">
+            <div class="img2">
+              <img src="./Assets/WhatYouGet-2.png" alt="cover letter images" />
+            </div>
+            <div class="card-heading">
+              <h6>A Cover Letter Style That<br/>Stands Out Strong</h6>
+            </div>
+          </div>
+          <div class="card-para">
+            <p>
+              Stand out with a cover letter that speaks directly to the role and
+              reflects your strengths.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-section">
+            <div class="img3">
+              <img src="./Assets/WhatYouGet-3.png" alt="linkedIn Profile images" />
+            </div>
+            <div class="card-heading">
+              <h6>A LinkedIn Profile That <br />Works For You</h6>
+            </div>
+          </div>
+          <div class="card-para">
+            <p>
+              Attract the right eyes, start conversations, and show up in
+              recruiter searches.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-img-section">
+            <div class="img4">
+              <img src="./Assets/WhatYouGet-4.png" alt="Interview Strategy images" />
+            </div>
+            <div class="card-heading">
+              <h6>An Interview Strategy That Builds Confidence</h6>
+            </div>
+          </div>
+          <div class="card-para">
+            <p>
+              Interview preparation with real HR professionals so you speak
+              clearly confidently.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+
+  <script>
+  const hamburger = document.querySelector(".hamburger");
+  const closeBtn = document.querySelector(".close-btn");
+  const sidePanel = document.querySelector(".side-panel");
+  const overlay = document.querySelector(".overlay");
+
+  hamburger.addEventListener("click", () => {
+    sidePanel.classList.add("active");
+    overlay.classList.add("active");
+  });
+
+  closeBtn.addEventListener("click", () => {
+    sidePanel.classList.remove("active");
+    overlay.classList.remove("active");
+  });
+
+  overlay.addEventListener("click", () => {
+    sidePanel.classList.remove("active");
+    overlay.classList.remove("active");
+  });
+</script>
+  
+</body>
+</html>
