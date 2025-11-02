@@ -354,14 +354,27 @@ nav {
     flex-direction: column;
     text-align: center;
     padding: 20px;
+    padding-bottom: 0;
     }
   
     nav {
-    padding: 15px 20px;
-  }
+    padding: 10px;
+    }
 
+  .logo{
+    position: relative;
+    left: 0;
+    top: 10px;
+    margin: 0;
+  }
+  .company_logo{
+    margin: 0;
+    height: 40px;
+    justify-content: center;
+  }
   .hamburger {
     display: flex;
+    padding-right: 20px;
   }
 
   .nav-links {
@@ -410,12 +423,20 @@ nav {
     display: none;
   }
 
+  .hero-section{
+    margin: 2px;
+    padding: 0
+  
+  }
+
+
   .hero-heading h1 {
     font-size: 30px;
+    margin-top: 10px;
   }
 
   .hero-text {
-    font-size: 18px;
+    font-size: 14px;
     width: 100%;
   }
 
@@ -428,8 +449,9 @@ nav {
   .hero-image img {
     
     width: 100%;
-    margin-top: 40px;
-   
+    margin-top: 10px;
+    margin-left: 20px;
+    /* border: 2px solid black ; */
 
   }
 
